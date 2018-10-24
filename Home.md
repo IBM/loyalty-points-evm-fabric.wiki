@@ -11,7 +11,7 @@ Emerging Technologies
 
 
 # Description
-Ethereum brings a structured and innovative manner for writing smart contracts, and interacting with those smart contracts through libraries, for a decentralized application. Hyperledger Fabric provides a modular architecture, and a consensus protocols that do not require a native cryptocurrency.  This pattern illustrates how Ethereum tools like Solidity for writing smart contract, and web3.js library for interacting with the smart contract can be used in a blockchain application with a Hyperledger Fabric network. The pattern provides steps on deploying Fabric locally with EVM, and creating a proxy for interacting with the smart contract through a Node.js web application.
+Hyperledger Fabric provides a blockchain network with a modular architecture and consensus protocols that do not require a native cryptocurrency.  Ethereum offers a structured and innovative option for writing smart contracts and interacting with those smart contracts through libraries, for a decentralized application. This code pattern illustrates how Ethereum tools -- like Solidity for writing smart contract and web3.js library for interacting with smart contracts -- can be used in a blockchain application with a Hyperledger Fabric network. The pattern provides steps for deploying Fabric locally with Ethereum Virtual Machine (EVM) and creating a proxy for interacting with the smart contract through a Node.js web application.
 
 
 # Author
